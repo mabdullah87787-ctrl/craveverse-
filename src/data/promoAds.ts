@@ -12,7 +12,7 @@ export interface PromoAd {
 }
 
 /**
- * 14 unique, audio-stripped, edited TFC promotional ads.
+ * 15 unique, audio-stripped, edited TFC promotional ads.
  * Order: Restaurant tour first, Pizza second, savory & shakes next, then warm & chilled desserts.
  * Note: Duplicate Chicken Shawarma GIF excluded so it appears only once.
  */
@@ -115,6 +115,16 @@ export const PROMO_ADS: PromoAd[] = [
     caption: 'Crisp Belgian waffles crowned with vanilla ice cream, berries, and warm chocolate.',
     videoSrc: '/videos/ads/chocolate-waffles.mp4',
     posterSrc: '/videos/ads/chocolate-waffles.jpg',
+    targetRoute: '/menu',
+  },
+  {
+    id: 'red-velvet-pastry',
+    title: 'Red Velvet Cream Pastry',
+    shortLabel: 'Red Velvet',
+    category: 'Desserts',
+    caption: 'Moist cocoa-crimson sponge layered with silky cream cheese frosting.',
+    videoSrc: '/videos/ads/red-velvet-pastry.mp4',
+    posterSrc: '/videos/ads/red-velvet-pastry.jpg',
     targetRoute: '/menu',
   },
   {

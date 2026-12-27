@@ -318,8 +318,8 @@ export function AllAdsGallery({ onNavigate }: PromoAdsProps) {
   const [expandedAd, setExpandedAd] = useState<PromoAd | null>(null);
   const featureFilm = PROMO_ADS[0];
   const mainFoodAds = PROMO_ADS.slice(1, 7);
-  const warmDesserts = PROMO_ADS.slice(7, 10);
-  const sweetTreats = PROMO_ADS.slice(10);
+  const warmDesserts = PROMO_ADS.slice(7, 11);
+  const sweetTreats = PROMO_ADS.slice(11);
   const heroVideoRef = useRef<HTMLVideoElement | null>(null);
 
   useEffect(() => {
@@ -435,12 +435,12 @@ export function AllAdsGallery({ onNavigate }: PromoAdsProps) {
           ))}
         </div>
 
-        {/* 08..10. Balanced 3x1 row for Warm Desserts */}
+        {/* 08..11. Balanced 4x1 row (2x2 on tablet) for Desserts & Pastry */}
         <div className="space-y-4 pt-2">
           <p className="text-xs font-semibold text-[#FFCB45] tracking-[0.18em]">
-            Warm Desserts
+            Desserts & Pastry
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {warmDesserts.map((ad, idx) => (
               <AdGalleryCard
                 key={ad.id}
@@ -453,7 +453,7 @@ export function AllAdsGallery({ onNavigate }: PromoAdsProps) {
           </div>
         </div>
 
-        {/* 11..14. Balanced 4x1 row (2x2 on tablet) for Bakery & Ice Cream */}
+        {/* 12..15. Balanced 4x1 row (2x2 on tablet) for Bakery & Ice Cream */}
         <div className="space-y-4 pt-2">
           <p className="text-xs font-semibold text-[#FFCB45] tracking-[0.18em]">
             Bakery & Ice Cream
@@ -463,7 +463,7 @@ export function AllAdsGallery({ onNavigate }: PromoAdsProps) {
               <AdGalleryCard
                 key={ad.id}
                 ad={ad}
-                index={idx + 10}
+                index={idx + 11}
                 onExpand={setExpandedAd}
                 onNavigate={onNavigate}
               />
