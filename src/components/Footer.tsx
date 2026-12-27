@@ -30,7 +30,7 @@ export function Footer({ onNavigate }: FooterProps) {
               }}
               className="inline-flex items-center gap-2.5 font-display text-2xl font-extrabold tracking-tight text-[#FFFFFF]"
             >
-              <CraveLogoMark className="w-7 h-7" />
+              <CraveLogoMark className="w-12 h-12 shrink-0" />
               <span>CRAVEVERSE</span>
             </a>
             <p className="text-xs font-bold text-[#FFCB45] tracking-wider">

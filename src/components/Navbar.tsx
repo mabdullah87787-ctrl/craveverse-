@@ -2,6 +2,7 @@ import { Menu, ShoppingBag, X } from 'lucide-react';
 import { useState } from 'react';
 import { useCart } from '../context/CartContext';
 import { RoutePath } from '../types';
+import { resolveAssetUrl } from './FoodImage';
 
 interface NavbarProps {
   currentPath: string;
@@ -16,29 +17,14 @@ const NAV_LINKS: { label: string; path: RoutePath }[] = [
   { label: 'Contact', path: '/contact' },
 ];
 
-export function CraveLogoMark({ className = 'w-7 h-7' }: { className?: string }) {
+export function CraveLogoMark({ className = 'w-11 h-11' }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 36 36"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
+    <img
+      src={resolveAssetUrl('/assets/aistudio/The_Food_Corner_Burger_Badge_93afcf4d.webp')}
+      alt=""
       aria-hidden="true"
-    >
-      <rect width="36" height="36" rx="9" fill="#FF5A1F" />
-      {/* Crown brioche bun + flame arc */}
-      <path
-        d="M9.5 16.5C9.5 11.8 13.3 8.5 18 8.5C22.7 8.5 26.5 11.8 26.5 16.5H9.5Z"
-        fill="#101010"
-      />
-      {/* Melted golden cheese wave */}
-      <path
-        d="M8.5 19H27.5L24.5 22L21 19.8L18 22.5L15 19.8L11.5 22L8.5 19Z"
-        fill="#FFCB45"
-      />
-      {/* Seared smash patty + bottom bun */}
-      <rect x="9.5" y="23.5" width="17" height="3.2" rx="1.6" fill="#101010" />
-    </svg>
+      className={`rounded-full object-cover ring-1 ring-[#FF5A1F]/40 bg-[#101010] ${className}`}
+    />
   );
 }
 
@@ -63,7 +49,7 @@ export function Navbar({ currentPath, onNavigate }: NavbarProps) {
           }}
           className="inline-flex items-center gap-2.5 font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#FFFFFF] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F] rounded"
         >
-          <CraveLogoMark className="w-7 h-7 shrink-0" />
+          <CraveLogoMark className="w-11 h-11 shrink-0" />
           <span>CRAVEVERSE</span>
         </a>
 

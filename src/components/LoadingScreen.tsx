@@ -16,9 +16,7 @@ export function LoadingScreen({ onDismiss }: LoadingScreenProps) {
       aria-label="Loading CRAVEVERSE"
     >
       <div className="flex flex-col items-center text-center max-w-md">
-        <div className="w-12 h-12 rounded-xl bg-[#FF5A1F]/15 border border-[#FF5A1F]/40 flex items-center justify-center mb-5">
-          <CraveLogoMark className="w-7 h-7" />
-        </div>
+        <CraveLogoMark className="w-24 h-24 mb-5 shadow-2xl" />
         <h1 className="font-display text-4xl sm:text-5xl font-extrabold tracking-tight text-[#FFF4E8]">
           CRAVEVERSE
         </h1>
